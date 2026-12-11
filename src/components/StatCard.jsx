@@ -1,4 +1,4 @@
-import { Card} from "react-bootstrap";
+import { Card } from "react-bootstrap";
 
 export default function StatCard({ Icon, Label, value, unit, delta}) {
     const trend = delta >0 ? "danger" : delta <0 ? "success" : "primary";
