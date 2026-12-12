@@ -1,8 +1,8 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Container, Row, Col, Alert, Spinner } from "react-bootstrap";
-import Header from "./api/components/Header";           // parte 1
-import MainContent from "./api/components/MainContent"; // parte 2
-import SidePanel from "./api/components/SidePanel";     // parte 3
+import Header from "./components/Header";           // parte 1
+import MainContent from "./components/MainContent"; // parte 2
+import SidePanel from "./components/SidePanel";     // parte 3
 import { fetchWeather } from "./api/weather";
 
 // App non disegna nulla di suo: tiene lo stato, fa la fetch e smista i dati.

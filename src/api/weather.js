@@ -1,4 +1,4 @@
-const KEY = import.meta.env.VITE_OWM_KEY="5d00a534e06c83697da9336edc5ac1b3"
+﻿const KEY = import.meta.env.VITE_OWM_KEY;
 const BASE = "https://api.openweathermap.org/data/2.5";
 
 async function get(endpoint, city) {
