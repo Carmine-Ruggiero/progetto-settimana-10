@@ -7,7 +7,7 @@ import { fetchWeather } from "./api/weather";
 
 // App non disegna nulla di suo: tiene lo stato, fa la fetch e smista i dati.
 export default function App() {
-  const [city, setCity] = useState("Bergamo");
+  const [city, setCity] = useState("Londra");
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
