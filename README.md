@@ -1,3 +1,8 @@
+
+
+
+
+
 # Meteo App ⛅
 
 Applicazione meteo realizzata con React e Bootstrap, senza Redux. Permette di cercare una città e vedere il meteo attuale, le previsioni dei prossimi giorni, gli orari di alba e tramonto e una breve descrizione della città con una foto.
