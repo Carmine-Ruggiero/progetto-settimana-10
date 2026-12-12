@@ -2,8 +2,9 @@ import { Row, Col } from "react-bootstrap";
 import { Wind, CloudRain, Thermometer, Droplets } from "lucide-react";
 import StatCard from "./StatCard";
 import TempChart from "./TempChart";
+import CityInfo from "./CityInfo"; // <-- nuova
 
-// Parte 2: tutto il contenuto centrale (4 card + grafico)
+// Parte 2: tutto il contenuto centrale (4 card + grafico + info città)
 export default function MainContent({ current, forecast }) {
   const [next, after] = forecast.list; // prossime due fasce da 3 ore
 
@@ -32,6 +33,7 @@ export default function MainContent({ current, forecast }) {
         ))}
       </Row>
       <TempChart forecast={forecast} />
+      <CityInfo city={current.name} /> {/* <-- nuova */}
     </>
   );
 }
