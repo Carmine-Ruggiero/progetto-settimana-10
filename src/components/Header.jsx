@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Row, Col, Form, InputGroup, Button } from "react-bootstrap";
 import { Search, X } from "lucide-react";
 
-const QUICK = ["Genova", "Milano", "Roma", "Napoli"];
+const QUICK = ["New York", "Londra", "Parigi", "Napoli"];
 
 export default function Header({ city, onSearch }) {
   const [text, setText] = useState(city); // stato locale: solo il testo dell'input
